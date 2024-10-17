@@ -18,5 +18,4 @@ typedef struct Course
 } Course;
 
 // 函数原型
-
 #endif

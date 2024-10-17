@@ -186,21 +186,6 @@ const Student *get_const_student(const Student *head, const char *id)
     }
     return NULL;
 }
-
-// 根据id查找课程
-const Course *get_course(const Course *head, const char *id)
-{
-    const Course *current = head;
-    while (current != NULL)
-    {
-        if (strcmp(current->id, id) == 0)
-        {
-            return current;
-        }
-        current = current->next;
-    }
-    return NULL;
-}
 // 从文件中加载学生信息（包含所选的课程列表信息）
 void load_students_from_file(Student **head, const char *filename, const Course *course_head)
 {
