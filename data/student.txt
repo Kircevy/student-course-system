@@ -1,0 +1,26 @@
+1006 wgz
+C203
+C202
+C102
+C101
+end
+1005 Eve
+C103
+C101
+end
+1004 David
+C202
+end
+1003 Charlie
+C201
+C103
+end
+1002 Bob
+C203
+C202
+C201
+end
+1001 Alice
+C102
+C101
+end
