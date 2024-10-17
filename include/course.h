@@ -18,4 +18,14 @@ typedef struct Course
 } Course;
 
 // 函数原型
+void add_course(Course **head, const char *id, const char *name, int credits, const char *properties, int selected_num, int max_students);
+void delete_course(Course **head, const char *id);
+void update_course(Course **head, const char *id);
+void view_course(const Course *head, const char *id);
+Course *get_course(Course **head, const char *id);
+const Course *get_const_course(const Course *head, const char *id);
+void list_courses(const Course *head);
+void load_courses_from_file(Course **head, const char *filename);
+void save_courses_to_file(const Course *head, const char *filename);
+void log_action(const char *action, const char *details);
 #endif
