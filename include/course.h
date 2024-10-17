@@ -27,5 +27,6 @@ const Course *get_const_course(const Course *head, const char *id);
 void list_courses(const Course *head);
 void load_courses_from_file(Course **head, const char *filename);
 void save_courses_to_file(const Course *head, const char *filename);
-void log_action(const char *action, const char *details);
+void log_action(const char *action, const char *details);//日志函数
+
 #endif

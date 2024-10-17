@@ -43,6 +43,7 @@ void add_student(Student **head, const char *id, const char *name, const Course 
         printf("添加学生信息成功！\n");
     }
 
+    //记录添加学生日志
     log_action("Add-student", id);
 }
 
@@ -84,6 +85,7 @@ void delete_student(Student **head, const char *id)
     free(current);
 
     printf("删除学生信息成功！\n");
+    //记录删除学生日志
     log_action("Delete", id);
 }
 
@@ -112,6 +114,7 @@ void update_student(Student **head, const char *id)
     }
     printf("更新成功!\n");
 
+    //记录更新学生日志
     log_action("Update", id);
 }
 
@@ -127,6 +130,8 @@ void find_student(const Student *head, const char *id)
     printf("ID: %s, 姓名: %s, 总学分: %d\n", student->id, student->name, student->total_credits);
     // 打印课程列表
     print_student_courses(student);
+
+    //记录查询学生日志
     log_action("find", id);
 }
 

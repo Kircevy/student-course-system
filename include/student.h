@@ -25,9 +25,10 @@ void find_student(const Student *head, const char *id);
 void list_students(const Student *head);
 int contains_student(const Student *head, const char *id);
 Student *get_student(Student **head, const char *id);
-const Student *get_const_student(const Student *head, const char *id); // const 版本
+const Student *get_const_student(const Student *head, const char *id); // const 版本函数
 void load_students_from_file(Student **head, const char *filename, const Course *course_head);
 void save_students_to_file(const Student *head, const char *filename);
 void log_action(const char *action, const char *details);
+
 
 #endif // STUDENT_H

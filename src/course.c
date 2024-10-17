@@ -20,6 +20,7 @@ void add_course(Course **head, const char *id, const char *name, int credits, co
     new_course->next = *head;
     *head = new_course;
 
+    //添加课程信息到日志
     log_action("Add-Course", id);
 }
 
@@ -48,6 +49,8 @@ void delete_course(Course **head, const char *id)
     free(current);
 
     printf("删除课程成功！\n");
+
+    //记录删除课程日志
     log_action("Delete-Course", id);
 }
 
@@ -112,6 +115,8 @@ void update_course(Course **head, const char *id)
     }
 
     printf("更新课程成功!\n");
+
+    //记录更新课程日志
     log_action("Update-Course", id);
 }
 
@@ -145,6 +150,7 @@ void view_course(const Course *head, const char *id)
     printf("已选人数: %d\n", course->selected_num);
     printf("人数上限: %d\n", course->max_students);
 
+    //记录查询课程日志
     log_action("View-Course", id);
 }
 // 列出所有课程信息
@@ -198,5 +204,7 @@ void save_courses_to_file(const Course *head, const char *filename)
     }
 
     fclose(file);
+
+    //记录保存课程到文件的日志
     log_action("Save-Courses", "Saved courses to file");
 }

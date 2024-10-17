@@ -63,6 +63,7 @@ int main()
                 {
                     break;
                 }
+                //为课程id分配内存
                 course_ids[count] = (char *)malloc(strlen(buffer) + 1);
                 if (course_ids[count] == NULL)
                 {
