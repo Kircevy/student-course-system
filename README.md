@@ -38,23 +38,7 @@
 - 课程人数上限
 
 ## 项目结构
-student-course-system/
-├── bin/                # 编译后的可执行文件
-├── data/               # 数据文件（学生表和课程表）
-│   ├── student.txt
-│   └── class.txt
-├── include/            # 头文件
-│   ├── course.h
-│   ├── student.h
-│   └── .gitkeep
-├── log/                # 记录日志的信息
-│   └── log.log
-├── src/                # 主逻辑代码
-│   ├── main.c
-│   ├── student.c
-│   └── course.c
-├── makefile            # Makefile 文件
-└── README.md           # 项目说明文档
+![输入图片说明](%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%841.png)
 
 ## 依赖
 
